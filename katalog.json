@@ -27,6 +27,35 @@
         "Plechy peč postupně ve středu trouby. Po 10 minutách zkontroluj okraje. Jakmile lehce zezlátnou a střed už není lesklý, plech v chňapkách vyndej. Obvykle to trvá 10–13 minut na plech.",
         "Sušenky nech 5 minut na plechu, aby zpevnily. Potom je přendej na mřížku a nech vychladnout."
       ]
+    },
+    {
+      "id": "syrove-bramboracky",
+      "title": "Křupavé bramboráčky se sýrem",
+      "method": "Smažím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "30 min",
+      "yield": "8 malých bramboráčků",
+      "image": "obrazky/bramboracky.webp",
+      "ingredients": [
+        "350 g oloupaných brambor",
+        "60 g strouhaného eidamu",
+        "1 vejce",
+        "2 lžíce hladké mouky",
+        "½ lžičky majoránky",
+        "špetka soli",
+        "2 lžíce řepkového oleje na smažení",
+        "bílý jogurt a pažitka k podávání"
+      ],
+      "steps": [
+        "Brambory nastrouhej nahrubo do mísy. Po částech je vezmi do dlaní, vymačkej z nich vodu a přendej je do suché mísy.",
+        "Přidej sýr, vejce, mouku, majoránku a špetku soli. Promíchej. Směs má na lžíci držet pohromadě.",
+        "Na pánvi rozehřej na středním stupni trochu oleje. Lžící opatrně polož na pánev tři malé hromádky a rozetři je na placičky silné asi půl centimetru.",
+        "Smaž 3–4 minuty. Jakmile jsou okraje zlaté a placička jde snadno podebrat, obrať ji širokou obracečkou. Druhou stranu smaž další 3–4 minuty.",
+        "První placičku rozlom. Brambory uvnitř mají být měkké. Pokud ještě křupou, stáhni teplotu a krátce dopeč. Stejně usmaž zbývající těsto.",
+        "Bramboráčky podávej teplé se lžící jogurtu a nasekanou pažitkou."
+      ]
     }
   ]
 }
