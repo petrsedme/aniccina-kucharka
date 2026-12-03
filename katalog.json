@@ -150,7 +150,7 @@
       ],
       "time": "15 min",
       "yield": "1 porce",
-      "image": "obrazky/pizza-tortilla.svg",
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800",
       "ingredients": [
         "1 pšeničná tortilla",
         "2 lžíce rajčatové passaty",
@@ -194,6 +194,34 @@
         "Přidej mouku, kakao a sůl a krátce promíchej.",
         "Těsto nalij do formy a peč 22–28 minut, dokud okraje nezpevní a na špejli nezůstanou jen vlhké drobečky, nikoli syrové těsto.",
         "S dospělým vyndej formu z trouby, nech vychladnout a nakrájej na devět kousků."
+      ]
+    },
+    {
+      "id": "palacinky-jahody",
+      "title": "Palačinky s jahodami",
+      "method": "Smažím",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "25 min",
+      "yield": "6 palačinek",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?w=800",
+      "ingredients": [
+        "150 g hladké mouky",
+        "300 ml mléka",
+        "2 vejce",
+        "špetka soli",
+        "trocha řepkového oleje",
+        "150 g jahod",
+        "100 g bílého jogurtu"
+      ],
+      "steps": [
+        "V míse rozmíchej vejce s mlékem.",
+        "Postupně přisyp mouku a sůl a vyšlehej hladké těsto.",
+        "Nech těsto 5 minut odpočinout.",
+        "S dospělým rozehřej pánev na středním stupni a lehce ji potři olejem.",
+        "Nalij malou naběračku těsta a rozlij po pánvi. Opékej asi 1–2 minuty, otoč a dopeč druhou stranu.",
+        "Jahody omyj a nakrájej. Hotové palačinky naplň jogurtem a jahodami."
       ]
     }
   ]
