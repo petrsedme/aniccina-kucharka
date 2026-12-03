@@ -223,6 +223,36 @@
         "Nalij malou naběračku těsta a rozlij po pánvi. Opékej asi 1–2 minuty, otoč a dopeč druhou stranu.",
         "Jahody omyj a nakrájej. Hotové palačinky naplň jogurtem a jahodami."
       ]
+    },
+    {
+      "id": "penne-rajcatova-omacka",
+      "title": "Penne s krémovou rajčatovou omáčkou",
+      "method": "Vařím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "25 min",
+      "yield": "2 porce",
+      "image": "https://ministryofcurry.com/wp-content/uploads/2018/07/Pasta-with-Creamy-Tomato-Sauce-1.jpg",
+      "ingredients": [
+        "200 g těstovin penne",
+        "250 ml rajčatové passaty",
+        "100 ml smetany na vaření",
+        "1 stroužek česneku",
+        "1 lžíce olivového oleje",
+        "30 g strouhaného parmezánu",
+        "několik lístků bazalky",
+        "sůl podle chuti"
+      ],
+      "steps": [
+        "Připrav si všechny suroviny a omyj bazalku.",
+        "S dospělým přiveď v hrnci osolenou vodu k varu a uvař těstoviny podle návodu na obalu.",
+        "S dospělým oloupej a nasekej česnek. V hlubší pánvi zahřej olej na mírném stupni a česnek krátce orestuj, aby nezhnědl.",
+        "Přilij passatu, lehce osol a nech za občasného míchání 8 minut mírně probublávat.",
+        "Přidej smetanu a polovinu parmezánu, promíchej a ještě 2 minuty zahřívej.",
+        "Dospělý slije horkou vodu z těstovin. Těstoviny přidej do omáčky a promíchej. Pokud je omáčka příliš hustá, přidej trochu vody z těstovin, kterou dospělý předem odložil.",
+        "Rozděl na dva talíře, posyp zbývajícím parmezánem a ozdob bazalkou."
+      ]
     }
   ]
 }
