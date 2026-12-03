@@ -167,6 +167,34 @@
         "Peč 7–10 minut, dokud se sýr nerozpustí a okraje nezezlátnou.",
         "S dospělým vyndej plech, nech pizzu chvíli zchladnout a nakrájej ji."
       ]
+    },
+    {
+      "id": "cokoladove-brownies",
+      "title": "Čokoládové brownies",
+      "method": "Peču",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "40 min",
+      "yield": "9 kousků",
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800",
+      "ingredients": [
+        "150 g hořké čokolády",
+        "120 g másla",
+        "130 g cukru",
+        "2 vejce",
+        "80 g hladké mouky",
+        "15 g kakaa",
+        "špetka soli"
+      ],
+      "steps": [
+        "S dospělým předehřej troubu na 175 °C a vylož formu 20 × 20 cm pečicím papírem.",
+        "S dospělým rozpusť máslo a čokoládu ve vodní lázni a nech směs mírně zchladnout.",
+        "Vejce vyšlehej s cukrem a vmíchej čokoládovou směs.",
+        "Přidej mouku, kakao a sůl a krátce promíchej.",
+        "Těsto nalij do formy a peč 22–28 minut, dokud okraje nezpevní a na špejli nezůstanou jen vlhké drobečky, nikoli syrové těsto.",
+        "S dospělým vyndej formu z trouby, nech vychladnout a nakrájej na devět kousků."
+      ]
     }
   ]
 }
