@@ -56,6 +56,61 @@
         "První placičku rozlom. Brambory uvnitř mají být měkké. Pokud ještě křupou, stáhni teplotu a krátce dopeč. Stejně usmaž zbývající těsto.",
         "Bramboráčky podávej teplé se lžící jogurtu a nasekanou pažitkou."
       ]
+    },
+    {
+      "id": "bananove-livanecky",
+      "title": "Banánové lívanečky",
+      "method": "Smažím",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "20 min",
+      "yield": "2 porce",
+      "ingredients": [
+        "1 zralý banán",
+        "1 vejce",
+        "100 ml mléka",
+        "100 g hladké mouky",
+        "½ lžičky prášku do pečiva",
+        "trocha oleje"
+      ],
+      "steps": [
+        "Banán rozmačkej vidličkou.",
+        "Přidej vejce a mléko.",
+        "Přisyp mouku a prášek do pečiva a vymíchej těsto.",
+        "S dospělým rozehřej na pánvi trochu oleje na středním stupni.",
+        "Lžící vytvoř malé lívanečky.",
+        "Smaž přibližně 2 minuty z každé strany dozlatova a do propečení.",
+        "Ozdob ovocem nebo čokoládou podle chuti."
+      ]
+    },
+    {
+      "id": "krupave-syrove-placicky",
+      "title": "Křupavé sýrové placičky",
+      "method": "Smažím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "25 min",
+      "yield": "2 porce",
+      "ingredients": [
+        "300 g vařených brambor",
+        "100 g strouhaného eidamu",
+        "1 vejce",
+        "3 lžíce hladké mouky",
+        "špetka soli",
+        "olej na smažení"
+      ],
+      "steps": [
+        "Vařené brambory rozmačkej.",
+        "Přidej nastrouhaný sýr, vejce, mouku a sůl.",
+        "Vše důkladně promíchej.",
+        "Rukama vytvoř malé placičky.",
+        "S dospělým rozehřej trochu oleje na pánvi na středním stupni.",
+        "Smaž 3–4 minuty z každé strany dozlatova a do propečení.",
+        "Polož placičky na papírovou utěrku.",
+        "Podávej s kečupem nebo jogurtovým dipem."
+      ]
     }
   ]
 }
