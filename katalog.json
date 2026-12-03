@@ -140,6 +140,33 @@
         "Peč 20–25 minut. Špejle zapíchnutá do těsta má vyjít bez syrového těsta. S vyndáním horké formy pomůže dospělý.",
         "Nech muffiny vychladnout."
       ]
+    },
+    {
+      "id": "pizza-tortilla",
+      "title": "Rychlá pizza z tortilly",
+      "method": "Peču",
+      "tags": [
+        "Slané"
+      ],
+      "time": "15 min",
+      "yield": "1 porce",
+      "image": "obrazky/pizza-tortilla.svg",
+      "ingredients": [
+        "1 pšeničná tortilla",
+        "2 lžíce rajčatové passaty",
+        "60 g strouhané mozzarelly",
+        "2 plátky šunky",
+        "3 cherry rajčata",
+        "špetka oregana"
+      ],
+      "steps": [
+        "S dospělým předehřej troubu na 200 °C.",
+        "Polož tortillu na plech s pečicím papírem.",
+        "Potři ji passatou a nech okraj volný.",
+        "Posyp sýrem, přidej nakrájenou šunku, rozpůlená rajčata a oregano.",
+        "Peč 7–10 minut, dokud se sýr nerozpustí a okraje nezezlátnou.",
+        "S dospělým vyndej plech, nech pizzu chvíli zchladnout a nakrájej ji."
+      ]
     }
   ]
 }
