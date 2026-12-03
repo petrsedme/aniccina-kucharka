@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "language": "cs",
+  "recipes": [
+    {
+      "id": "cokoladove-cookies",
+      "title": "Čokoládové cookies",
+      "method": "Peču",
+      "tags": [
+        "Sladké"
+      ],
+      "yield": "12 sušenek",
+      "ingredients": [
+        "100 g změklého másla",
+        "90 g třtinového cukru",
+        "1 vejce velikosti M",
+        "170 g hladké mouky",
+        "½ lžičky kypřicího prášku",
+        "špetka soli",
+        "100 g čokolády nasekané na malé kousky nebo čokoládových peciček"
+      ],
+      "steps": [
+        "Připrav si dva plechy a vylož je pečicím papírem. Troubu předehřej na 180 °C při horním a dolním ohřevu (160 °C při horkovzduchu).",
+        "V míse utři změklé máslo s cukrem do krému. Přidej vejce a rozmíchej dohladka.",
+        "V druhé míse promíchej mouku, kypřicí prášek a sůl. Přisyp je k máslu, krátce promíchej a zapracuj čokoládu.",
+        "Těsto dej na 20 minut do lednice. Potom ho rozděl na 12 hromádek, na každý plech polož šest a mezi nimi nech asi 5 cm místa.",
+        "Plechy peč postupně ve středu trouby. Po 10 minutách zkontroluj okraje. Jakmile lehce zezlátnou a střed už není lesklý, plech v chňapkách vyndej. Obvykle to trvá 10–13 minut na plech.",
+        "Sušenky nech 5 minut na plechu, aby zpevnily. Potom je přendej na mřížku a nech vychladnout."
+      ]
+    }
+  ]
+}
