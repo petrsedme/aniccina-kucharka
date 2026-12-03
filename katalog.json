@@ -111,6 +111,35 @@
         "Polož placičky na papírovou utěrku.",
         "Podávej s kečupem nebo jogurtovým dipem."
       ]
+    },
+    {
+      "id": "boruvkove-muffiny",
+      "title": "Borůvkové muffiny",
+      "method": "Peču",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "35 min",
+      "yield": "12 muffinů",
+      "image": "obrazky/boruvkove-muffiny.svg",
+      "ingredients": [
+        "250 g hladké mouky",
+        "100 g cukru",
+        "2 lžičky kypřicího prášku",
+        "2 vejce",
+        "150 ml mléka",
+        "80 ml řepkového oleje",
+        "150 g borůvek"
+      ],
+      "steps": [
+        "S dospělým předehřej troubu na 180 °C a připrav 12 papírových košíčků do formy.",
+        "Promíchej mouku, cukr a kypřicí prášek.",
+        "V jiné míse rozmíchej vejce, mléko a olej.",
+        "Spoj obě směsi a krátce promíchej. Opatrně vmíchej borůvky.",
+        "Naplň košíčky do tří čtvrtin.",
+        "Peč 20–25 minut. Špejle zapíchnutá do těsta má vyjít bez syrového těsta. S vyndáním horké formy pomůže dospělý.",
+        "Nech muffiny vychladnout."
+      ]
     }
   ]
 }
