@@ -253,6 +253,32 @@
         "Dospělý slije horkou vodu z těstovin. Těstoviny přidej do omáčky a promíchej. Pokud je omáčka příliš hustá, přidej trochu vody z těstovin, kterou dospělý předem odložil.",
         "Rozděl na dva talíře, posyp zbývajícím parmezánem a ozdob bazalkou."
       ]
+    },
+    {
+      "id": "jogurtovy-pohar-s-granolou",
+      "title": "Jogurtový pohár s ovocem a granolou",
+      "method": "Bez vaření",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "10 min",
+      "yield": "2 porce",
+      "image": "https://cupofyum.com/uploads/images/000/026/377/26377-fruit-yogurt-parfait-433350f0bbe60c9ba1a80de04db08b45.jpg",
+      "ingredients": [
+        "300 g bílého řeckého jogurtu",
+        "100 g čerstvých jahod",
+        "80 g borůvek",
+        "60 g granoly",
+        "2 lžičky medu"
+      ],
+      "steps": [
+        "Umyj si ruce a připrav dvě čisté skleničky.",
+        "Omyj ovoce a nech ho okapat. Jahody zbav stopek a s pomocí dospělého nakrájej na menší kousky.",
+        "Jogurt v misce promíchej s medem.",
+        "Do každé skleničky dej část jogurtu, ovoce a granoly.",
+        "Vrstvy zopakuj a navrch dej několik jahod a borůvek.",
+        "Podávej hned, aby granola zůstala křupavá."
+      ]
     }
   ]
 }
