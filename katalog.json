@@ -309,6 +309,31 @@
         "Naplň bramborové půlky směsí a posyp zbylým sýrem. S dospělým je vrať do trouby na 10–15 minut, až sýr zezlátne.",
         "Dospělý vyndá horký plech. Nech brambory trochu vychladnout a ozdob pažitkou."
       ]
+    },
+    {
+      "id": "bananovo-kakaovy-koktejl",
+      "title": "Banánovo-kakaový koktejl",
+      "method": "Bez vaření",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "10 min",
+      "yield": "2 porce",
+      "image": "https://content.jwplatform.com/thumbs/OOyTivon-720.jpg",
+      "ingredients": [
+        "2 zralé banány",
+        "300 ml studeného mléka",
+        "100 g bílého jogurtu",
+        "2 lžičky neslazeného kakaa",
+        "1 lžička medu (volitelně)"
+      ],
+      "steps": [
+        "Umyj si ruce, oloupej banány a nalámej je na menší kousky.",
+        "Do nádoby mixéru nalij mléko, přidej banány, jogurt a kakao.",
+        "Požádej dospělého, aby zkontroloval správné nasazení nádoby a víka a obsluhoval mixér. Mixujte asi 30–60 sekund dohladka.",
+        "Po vypnutí mixéru ochutnej koktejl. Pokud chceš, přidej med a požádej dospělého o krátké promixování.",
+        "Dospělý odpojí mixér od elektřiny a sejme nádobu. Koktejl rozlij do dvou sklenic a hned podávej. Čištění ostrých nožů nech na dospělém."
+      ]
     }
   ]
 }
