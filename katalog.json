@@ -279,6 +279,36 @@
         "Vrstvy zopakuj a navrch dej několik jahod a borůvek.",
         "Podávej hned, aby granola zůstala křupavá."
       ]
+    },
+    {
+      "id": "zapecene-brambory-brokolice-cedar",
+      "title": "Zapečené brambory s brokolicí a čedarem",
+      "method": "Peču",
+      "tags": [
+        "Slané"
+      ],
+      "time": "85 min",
+      "yield": "2 porce",
+      "image": "https://d50-a.sdn.cz/d_50/c_img_E_C/yyuFIs.jpeg?fl=cro%2C0%2C339%2C926%2C521%7Cres%2C1200%2C%2C1%7Cjpg%2C80%2C%2C1",
+      "ingredients": [
+        "2 velké brambory (celkem asi 500 g)",
+        "150 g brokolice",
+        "100 g strouhaného čedaru",
+        "3 lžíce zakysané smetany",
+        "10 g másla",
+        "1 lžička oleje",
+        "špetka soli",
+        "1 lžíce nasekané pažitky"
+      ],
+      "steps": [
+        "Brambory důkladně omyj, osuš, několikrát propíchni vidličkou a potři je olejem.",
+        "S dospělým předehřej troubu na 210 °C. Brambory polož na plech a peč 45–60 minut, až budou uvnitř měkké.",
+        "Brokolici rozděl na malé růžičky. S dospělým ji povař 4–5 minut ve vodě; dospělý vodu slije.",
+        "Dospělý vyndá plech z trouby. Brambory nech chvíli zchladnout a požádej dospělého, aby je podélně rozpůlil.",
+        "Lžičkou vydlabej část dužiny, ale nech asi půl centimetru u slupky. Dužinu rozmačkej s máslem, smetanou, solí a polovinou sýra. Přimíchej brokolici.",
+        "Naplň bramborové půlky směsí a posyp zbylým sýrem. S dospělým je vrať do trouby na 10–15 minut, až sýr zezlátne.",
+        "Dospělý vyndá horký plech. Nech brambory trochu vychladnout a ozdob pažitkou."
+      ]
     }
   ]
 }
