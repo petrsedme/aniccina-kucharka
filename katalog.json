@@ -417,6 +417,36 @@
         "Taštičky přesuň na plech a potřete zbylým vejcem. Dospělý vloží plech do trouby a vyndá jej v chňapkách. Peč 15–18 minut dozlatova.",
         "Nech taštičky aspoň 10 minut zchladnout. Podle chuti je lehce popraš moučkovým cukrem."
       ]
+    },
+    {
+      "id": "mrkvova-polevka-s-krutony",
+      "title": "Krémová mrkvová polévka s krutony",
+      "method": "Vařím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "35 min",
+      "yield": "2 porce",
+      "image": "https://najlepszewkuchni.pl/storage/recipes/2017_10_17/XKzdqpEy3uJJOz3UZc2u.jpg",
+      "ingredients": [
+        "300 g mrkve",
+        "100 g brambor",
+        "½ malé cibule",
+        "10 g másla",
+        "450 ml zeleninového vývaru",
+        "50 ml smetany na vaření",
+        "30 g hotových krutonů",
+        "1 lžíce nasekané petrželky",
+        "špetka soli podle chuti"
+      ],
+      "steps": [
+        "Umyj si ruce a zeleninu. S pomocí dospělého oloupej mrkev, brambory a cibuli a nakrájej je na malé kousky.",
+        "S dospělým rozehřej máslo v hrnci na mírném stupni a cibuli míchej asi 3 minuty.",
+        "Přidej mrkev, brambory a vývar. S dospělým přiveď k varu a potom vař mírně pod pokličkou asi 20 minut, až zelenina změkne.",
+        "Dospělý odstaví hrnec, nechá polévku trochu zchladnout a rozmixuje ji tyčovým mixérem dohladka. Horkou polévku ani mixér sama neobsluhuj.",
+        "Vmíchej smetanu a podle chuti osol. Dospělý polévku podle potřeby krátce prohřeje a nalije do misek.",
+        "Nech polévku trochu zchladnout a ozdob ji krutony a petrželkou."
+      ]
     }
   ]
 }
