@@ -334,6 +334,32 @@
         "Po vypnutí mixéru ochutnej koktejl. Pokud chceš, přidej med a požádej dospělého o krátké promixování.",
         "Dospělý odpojí mixér od elektřiny a sejme nádobu. Koktejl rozlij do dvou sklenic a hned podávej. Čištění ostrých nožů nech na dospělém."
       ]
+    },
+    {
+      "id": "salat-caprese",
+      "title": "Salát Caprese s rajčaty a bazalkou",
+      "method": "Bez vaření",
+      "tags": [
+        "Slané"
+      ],
+      "time": "10 min",
+      "yield": "2 porce",
+      "image": "https://cdn.myshoptet.com/usr/www.fit-day.cz/user/documents/upload/Blog/Sal%C3%A1t%20caprese%20s%20raj%C4%8Daty%2C%20mozzarelou%20a%20bazalkou%20na%20b%C3%ADl%C3%A9m%20tal%C3%AD%C5%99i.jpg",
+      "ingredients": [
+        "3 střední rajčata (asi 300 g)",
+        "250 g mozzarelly (hmotnost bez nálevu)",
+        "12 lístků čerstvé bazalky",
+        "1 lžíce olivového oleje",
+        "špetka soli",
+        "2 krajíce pečiva k podávání"
+      ],
+      "steps": [
+        "Umyj si ruce, rajčata a bazalku. Bazalku jemně osuš.",
+        "Mozzarellu nech okapat. S dohledem dospělého nakrájej rajčata a mozzarellu na plátky na stabilním prkénku.",
+        "Na dva talíře střídavě pokládej plátky rajčat a mozzarelly.",
+        "Mezi plátky vlož lístky bazalky, lehce osol a zakápni olivovým olejem.",
+        "Podávej hned s pečivem."
+      ]
     }
   ]
 }
