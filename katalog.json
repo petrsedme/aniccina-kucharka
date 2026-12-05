@@ -263,7 +263,7 @@
       ],
       "time": "10 min",
       "yield": "2 porce",
-      "image": "https://cupofyum.com/uploads/images/000/026/377/26377-fruit-yogurt-parfait-433350f0bbe60c9ba1a80de04db08b45.jpg",
+      "image": "obrazky/jogurtovy-pohar.webp",
       "ingredients": [
         "300 g bílého řeckého jogurtu",
         "100 g čerstvých jahod",
@@ -359,6 +359,61 @@
         "Na dva talíře střídavě pokládej plátky rajčat a mozzarelly.",
         "Mezi plátky vlož lístky bazalky, lehce osol a zakápni olivovým olejem.",
         "Podávej hned s pečivem."
+      ]
+    },
+    {
+      "id": "quesadilla-kukurice-syr",
+      "title": "Křupavá quesadilla se sýrem a kukuřicí",
+      "method": "Smažím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "20 min",
+      "yield": "2 porce",
+      "image": "obrazky/quesadilla.webp",
+      "ingredients": [
+        "2 pšeničné tortilly",
+        "120 g strouhaného sýra, například goudy",
+        "80 g kukuřice z konzervy, slitá",
+        "2 lžíce zakysané smetany",
+        "2 lžíce rajčatové salsy",
+        "1 lžička oleje"
+      ],
+      "steps": [
+        "Kukuřici slij a osušíš ji čistou utěrkou. Každou tortillu posyp polovinou sýra a kukuřice, přelož napůl.",
+        "Požádej dospělého, aby ti pomohl rozehřát pánev na mírném až středním ohni. Pánev lehce potřete olejem.",
+        "Polož jednu přeloženou tortillu na pánev. Opékej přibližně 2–3 minuty, dokud není spodní strana zlatá a sýr nezačne tát.",
+        "Širokou obracečkou ji opatrně obrať a opékej ještě 2–3 minuty. Když tortilla tmavne příliš rychle, stáhni teplotu.",
+        "Stejně připrav druhou quesadillu. Dospělý je přenese na prkénko a nakrájí na trojúhelníky. Podávej se zakysanou smetanou a salsou."
+      ]
+    },
+    {
+      "id": "jablecne-tasticky",
+      "title": "Jablečné taštičky z listového těsta",
+      "method": "Peču",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "35 min",
+      "yield": "6 taštiček",
+      "image": "obrazky/jablecne-tasticky.webp",
+      "ingredients": [
+        "1 balení chlazeného listového těsta (asi 275 g)",
+        "2 menší jablka",
+        "1 lžíce cukru",
+        "½ lžičky mleté skořice",
+        "1 lžička hladké mouky",
+        "1 vejce na potření",
+        "1 lžička vody",
+        "moučkový cukr na posypání, volitelně"
+      ],
+      "steps": [
+        "S dospělým předehřej troubu na 200 °C při horním a dolním ohřevu (180 °C horkovzduch). Plech vylož pečicím papírem.",
+        "Jablka omyj. S pomocí dospělého je oloupej, zbav jádřinců a nakrájej na malé kostičky.",
+        "V misce promíchej jablka s cukrem, skořicí a moukou. Vejce rozšlehej s lžičkou vody.",
+        "Rozbal těsto a nakrájej ho na šest přibližně stejných čtverců. Doprostřed každého dej trochu jablečné směsi. Okraje potřete vejcem, čtverec přehni do trojúhelníku a okraje přitiskni vidličkou.",
+        "Taštičky přesuň na plech a potřete zbylým vejcem. Dospělý vloží plech do trouby a vyndá jej v chňapkách. Peč 15–18 minut dozlatova.",
+        "Nech taštičky aspoň 10 minut zchladnout. Podle chuti je lehce popraš moučkovým cukrem."
       ]
     }
   ]
