@@ -447,6 +447,28 @@
         "Vmíchej smetanu a podle chuti osol. Dospělý polévku podle potřeby krátce prohřeje a nalije do misek.",
         "Nech polévku trochu zchladnout a ozdob ji krutony a petrželkou."
       ]
+    },
+    {
+      "id": "jahody-v-cokolade",
+      "title": "Jahody v čokoládě",
+      "method": "Bez vaření",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "35 min",
+      "yield": "2 porce (asi 12 jahod)",
+      "image": "https://www.chowhound.com/img/gallery/the-best-way-to-store-chocolate-covered-strawberries/intro-1707837432.jpg",
+      "ingredients": [
+        "250 g čerstvých jahod",
+        "100 g mléčné nebo hořké čokolády"
+      ],
+      "steps": [
+        "Umyj si ruce a jahody. Jahody důkladně osuš papírovou utěrkou a ponech jim zelené stopky.",
+        "Připrav talíř vyložený pečicím papírem a nalámej čokoládu do misky vhodné do mikrovlnné trouby.",
+        "Dospělý čokoládu zahřívá v mikrovlnné troubě na poloviční výkon po 20 sekundách a mezi jednotlivými ohřevy ji promíchá. Jakmile je hladká, nech ji trochu zchladnout.",
+        "Uchop jahodu za stopku a namoč ji do vlažné rozpuštěné čokolády asi do dvou třetin. Nech přebytek okapat a polož ji na připravený papír. Opakuj se všemi jahodami.",
+        "Talíř dej asi na 20 minut do lednice, aby čokoláda ztuhla. Jahody rozděl na dvě porce a sněz ještě tentýž den."
+      ]
     }
   ]
 }
