@@ -82,7 +82,8 @@
         "Lžící vytvoř malé lívanečky.",
         "Smaž přibližně 2 minuty z každé strany dozlatova a do propečení.",
         "Ozdob ovocem nebo čokoládou podle chuti."
-      ]
+      ],
+      "image": "obrazky/bananove-livanecky.webp"
     },
     {
       "id": "krupave-syrove-placicky",
@@ -110,7 +111,8 @@
         "Smaž 3–4 minuty z každé strany dozlatova a do propečení.",
         "Polož placičky na papírovou utěrku.",
         "Podávej s kečupem nebo jogurtovým dipem."
-      ]
+      ],
+      "image": "obrazky/krupave-syrove-placicky.webp"
     },
     {
       "id": "boruvkove-muffiny",
