@@ -496,6 +496,33 @@
         "Dospělý vloží plech do trouby. Peč 18–23 minut, dokud šneci nezezlátnou a těsto nebude propečené.",
         "Dospělý vyndá plech v chňapkách. Nech šneky alespoň 5 minut zchladnout a podávej."
       ]
+    },
+    {
+      "id": "mlecna-ryze-se-skorici",
+      "title": "Krémová mléčná rýže se skořicí",
+      "method": "Vařím",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "45 min",
+      "yield": "2 porce",
+      "image": "https://assets.afcdn.com/story/20250418/2299152_w5568h5568c1cx2784cy1856cxt0cyt0cxb5568cyb3712.jpg",
+      "ingredients": [
+        "100 g kulatozrnné rýže",
+        "500 ml plnotučného mléka",
+        "1 lžíce cukru",
+        "1 sáček vanilkového cukru (8 g)",
+        "10 g másla",
+        "špetka soli",
+        "½ lžičky mleté skořice"
+      ],
+      "steps": [
+        "Umyj si ruce, odvaž rýži a krátce ji propláchni v sítku studenou vodou.",
+        "Do hlubšího hrnce nalij mléko, přidej rýži a špetku soli. S dospělým zahřej směs téměř k varu.",
+        "Stáhni ohřev na minimum a za dohledu dospělého vař 30–35 minut. Pravidelně míchej ode dna, aby se mléko nepřipálilo ani neuteklo.",
+        "Jakmile je rýže úplně měkká, vmíchej oba cukry a máslo. Pokud je příliš hustá, přidej trochu mléka a krátce prohřej.",
+        "Dospělý odstaví hrnec a rozdělí rýži do dvou misek. Nech ji několik minut zchladnout a posyp skořicí."
+      ]
     }
   ]
 }
