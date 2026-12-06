@@ -523,6 +523,33 @@
         "Jakmile je rýže úplně měkká, vmíchej oba cukry a máslo. Pokud je příliš hustá, přidej trochu mléka a krátce prohřej.",
         "Dospělý odstaví hrnec a rozdělí rýži do dvou misek. Nech ji několik minut zchladnout a posyp skořicí."
       ]
+    },
+    {
+      "id": "vajickova-pomazanka-pazitka",
+      "title": "Vajíčková pomazánka s pažitkou",
+      "method": "Bez vaření",
+      "tags": [
+        "Slané"
+      ],
+      "time": "15 min (z předem uvařených vajec)",
+      "yield": "2 porce",
+      "image": "https://terno.sk/img/recipes/95/IMG_3137_5662db466b7e4e9a00e5c78448cec289.jpg",
+      "ingredients": [
+        "3 vejce uvařená natvrdo a vychlazená",
+        "60 g žervé",
+        "1 lžíce bílého jogurtu",
+        "1 lžička plnotučné hořčice",
+        "2 lžíce čerstvé pažitky",
+        "špetka soli",
+        "4 menší krajíce chleba"
+      ],
+      "steps": [
+        "Umyj si ruce. Pokud nemáš uvařená vejce, požádej dospělého, aby je uvařil natvrdo (asi 10 minut od začátku varu), slil horkou vodu a vejce zchladil. Počítej pak asi s 15 minutami navíc.",
+        "Oloupej vychladlá vejce a rozmačkej je vidličkou v misce.",
+        "Přidej žervé, jogurt a hořčici. Promíchej do krémové pomazánky.",
+        "Pažitku omyj a s dohledem dospělého nastříhej čistými kuchyňskými nůžkami. Polovinu vmíchej do pomazánky a lehce osol.",
+        "Namaž pomazánku na chleba a posyp zbývající pažitkou. Nesnědenou pomazánku ulož ihned do lednice."
+      ]
     }
   ]
 }
