@@ -578,6 +578,35 @@
         "Dospělý vloží misku do trouby. Peč 25–30 minut, až jablka změknou a drobenka zezlátne.",
         "Dospělý vyndá horkou misku v chňapkách. Nech jablka 5 minut zchladnout a rozděl je na dvě porce."
       ]
+    },
+    {
+      "id": "kuskusovy-salat-s-fetou",
+      "title": "Kuskusový salát s fetou a zeleninou",
+      "method": "Vařím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "25 min",
+      "yield": "2 porce",
+      "image": "https://thebusybaker.ca/wp-content/uploads/2018/03/greek-couscous-salad-lunch-bowls-fbig2.jpg",
+      "ingredients": [
+        "120 g instantního kuskusu",
+        "150 ml vody (nebo podle návodu na obalu)",
+        "150 g cherry rajčat",
+        "150 g salátové okurky",
+        "100 g sýra feta",
+        "1 lžíce olivového oleje",
+        "1 lžíce citronové šťávy",
+        "1 lžíce nasekané petrželky"
+      ],
+      "steps": [
+        "Umyj si ruce, rajčata, okurku a petrželku. Odvaž kuskus do žáruvzdorné misky.",
+        "Dospělý uvaří vodu, zalije kuskus podle návodu na obalu a přikryje misku. Nech kuskus asi 5–10 minut nabobtnat.",
+        "S dohledem dospělého nakrájej rajčata na poloviny a okurku na malé kousky. Petrželku nasekej nebo nastříhej kuchyňskými nůžkami.",
+        "Dospělý odkryje misku směrem od obličeje. Kuskus načechrej vidličkou a nech zchladnout.",
+        "Přidej zeleninu, olivový olej, citronovou šťávu a petrželku. Promíchej a prsty navrch rozdrob fetu.",
+        "Rozděl do dvou misek a podávej. Zbytky ulož do lednice."
+      ]
     }
   ]
 }
