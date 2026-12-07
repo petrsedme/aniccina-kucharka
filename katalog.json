@@ -607,6 +607,32 @@
         "Přidej zeleninu, olivový olej, citronovou šťávu a petrželku. Promíchej a prsty navrch rozdrob fetu.",
         "Rozděl do dvou misek a podávej. Zbytky ulož do lednice."
       ]
+    },
+    {
+      "id": "nepecene-kakaove-kokosove-kulicky",
+      "title": "Nepečené kakaové kuličky s kokosem",
+      "method": "Bez vaření",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "40 min včetně chlazení",
+      "yield": "12 kuliček (4 porce)",
+      "image": "https://cdn.karaca.com/cms/biskuevili_top_7e682d08e1.webp",
+      "ingredients": [
+        "120 g máslových sušenek",
+        "50 g změklého másla",
+        "2 lžíce neslazeného kakaa",
+        "2–3 lžíce mléka",
+        "30 g strouhaného kokosu na obalení"
+      ],
+      "steps": [
+        "Umyj si ruce a připrav misku a talířek.",
+        "Sušenky dej do pevného sáčku, uzavři ho a válečkem je rozdrť na jemné drobečky.",
+        "V míse smíchej drobečky s kakaem a změklým máslem. Přidej dvě lžíce mléka a propracuj. Pokud se směs drolí, přidej ještě trochu mléka.",
+        "Rozděl směs na 12 dílků a dlaněmi vytvaruj kuličky.",
+        "Na talířek nasyp kokos a každou kuličku v něm obal.",
+        "Nech kuličky 25 minut ztuhnout v lednici. Uchovávej je zakryté v lednici a sněz do dvou dnů."
+      ]
     }
   ]
 }
