@@ -550,6 +550,34 @@
         "Pažitku omyj a s dohledem dospělého nastříhej čistými kuchyňskými nůžkami. Polovinu vmíchej do pomazánky a lehce osol.",
         "Namaž pomazánku na chleba a posyp zbývající pažitkou. Nesnědenou pomazánku ulož ihned do lednice."
       ]
+    },
+    {
+      "id": "pecena-jablka-s-ovesnou-drobenkou",
+      "title": "Pečená jablka s ovesnou drobenkou",
+      "method": "Peču",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "45 min",
+      "yield": "2 porce",
+      "image": "https://v.cdn.ww.com/media/system/wine/59b2724031527d0cf198665b/d1f8ca79-c80f-4209-a108-68de25710d26/owmt60w1alj2eidcrsme.jpg?enable=upscale&fit=crop&height=800&quality=80&width=800",
+      "ingredients": [
+        "2 střední jablka",
+        "40 g ovesných vloček",
+        "20 g hladké mouky",
+        "25 g másla",
+        "1 lžíce třtinového cukru",
+        "½ lžičky skořice",
+        "3 lžíce vody"
+      ],
+      "steps": [
+        "Umyj si ruce a jablka. Dospělý předehřeje troubu na 180 °C.",
+        "Požádej dospělého, aby jablka rozpůlil a odstranil jádřince. Polož půlky řezem nahoru do malé zapékací misky.",
+        "V misce promíchej vločky, mouku, cukr a skořici. Přidej změklé máslo a prsty vytvoř drobenku.",
+        "Rozděl drobenku na čtyři půlky jablek a na dno zapékací misky nalij vodu.",
+        "Dospělý vloží misku do trouby. Peč 25–30 minut, až jablka změknou a drobenka zezlátne.",
+        "Dospělý vyndá horkou misku v chňapkách. Nech jablka 5 minut zchladnout a rozděl je na dvě porce."
+      ]
     }
   ]
 }
