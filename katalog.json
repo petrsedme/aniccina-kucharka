@@ -661,6 +661,34 @@
         "Dospělý vloží pekáček do trouby. Peč 30–35 minut, dokud povrch nezezlátne a vejce uprostřed úplně neztuhnou.",
         "Dospělý vyndá pekáček v chňapkách. Nech 5 minut odpočinout a podávej s nakládanou okurkou."
       ]
+    },
+    {
+      "id": "krupicova-kase-s-kakaem",
+      "title": "Krupicová kaše s kakaem a máslem",
+      "method": "Vařím",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "15 min",
+      "yield": "2 porce",
+      "image": "https://zena-in.cz/media/clanky2/190468/dbf09f9f66111-kr4.jpg",
+      "ingredients": [
+        "500 ml mléka",
+        "60 g dětské krupičky",
+        "1 lžíce cukru",
+        "špetka soli",
+        "20 g másla",
+        "2 lžičky neslazeného kakaa",
+        "2 lžičky moučkového cukru na posypání"
+      ],
+      "steps": [
+        "Umyj si ruce a odměř všechny suroviny.",
+        "Do hlubšího hrnce nalij studené mléko, přisyp krupičku, cukr a sůl. Rozmíchej metličkou.",
+        "S dospělým zahřívej na středním stupni a stále míchej ode dna. Jakmile kaše začne probublávat, stáhni ohřev na minimum.",
+        "Za dohledu dospělého míchej ještě 5–7 minut, dokud kaše nezhoustne a krupička nezměkne. Pozor na horké prskající mléko.",
+        "Dospělý odstaví hrnec a rozdělí kaši do dvou misek. Na každou dej polovinu másla a posyp kakaem a moučkovým cukrem.",
+        "Nech několik minut zchladnout a podávej."
+      ]
     }
   ]
 }
