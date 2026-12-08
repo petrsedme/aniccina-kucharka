@@ -633,6 +633,34 @@
         "Na talířek nasyp kokos a každou kuličku v něm obal.",
         "Nech kuličky 25 minut ztuhnout v lednici. Uchovávej je zakryté v lednici a sněz do dvou dnů."
       ]
+    },
+    {
+      "id": "domaci-sunkofleky",
+      "title": "Domácí šunkofleky",
+      "method": "Peču",
+      "tags": [
+        "Slané"
+      ],
+      "time": "55 min",
+      "yield": "3 porce",
+      "image": "https://1gr.cz/fotky/idnes/07/bap/org/JVE86de32_12939_100417562.jpg",
+      "ingredients": [
+        "200 g těstovin fleky",
+        "150 g vařené šunky vcelku",
+        "3 vejce",
+        "150 ml mléka",
+        "10 g másla na vymazání pekáčku",
+        "špetka soli",
+        "3 nakládané okurky k podávání"
+      ],
+      "steps": [
+        "Umyj si ruce. Dospělý předehřeje troubu na 180 °C. Malý pekáček vymaž máslem.",
+        "S dospělým uvař těstoviny podle návodu na obalu. Dospělý slije horkou vodu a těstoviny nechá trochu zchladnout.",
+        "S dohledem dospělého nakrájej šunku na malé kostičky a promíchej ji s těstovinami v pekáčku.",
+        "V misce rozšlehej vejce s mlékem a špetkou soli. Směs nalij rovnoměrně na těstoviny. Po práci se syrovými vejci si umyj ruce.",
+        "Dospělý vloží pekáček do trouby. Peč 30–35 minut, dokud povrch nezezlátne a vejce uprostřed úplně neztuhnou.",
+        "Dospělý vyndá pekáček v chňapkách. Nech 5 minut odpočinout a podávej s nakládanou okurkou."
+      ]
     }
   ]
 }
