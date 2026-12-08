@@ -689,6 +689,33 @@
         "Dospělý odstaví hrnec a rozdělí kaši do dvou misek. Na každou dej polovinu másla a posyp kakaem a moučkovým cukrem.",
         "Nech několik minut zchladnout a podávej."
       ]
+    },
+    {
+      "id": "tunakova-pomazanka-s-citronem",
+      "title": "Jemná tuňáková pomazánka s citronem",
+      "method": "Bez vaření",
+      "tags": [
+        "Slané"
+      ],
+      "time": "15 min",
+      "yield": "2 porce",
+      "image": "https://cz1.staticac.cz/foto/admin/novinky/021057/tunakova_pomazanka_ac_canva.jpg",
+      "ingredients": [
+        "120 g konzervovaného tuňáka ve vlastní šťávě (po slití)",
+        "80 g žervé",
+        "1 lžíce bílého jogurtu",
+        "1 lžička citronové šťávy",
+        "1 lžíce nasekané pažitky",
+        "špetka soli podle chuti",
+        "1 malá bageta (asi 150 g)"
+      ],
+      "steps": [
+        "Umyj si ruce a pažitku. Požádej dospělého, aby otevřel konzervu a slil nálev. Pozor na ostré okraje víčka.",
+        "Tuňáka dej do misky a rozmělněj ho vidličkou na malé kousky.",
+        "Přidej žervé, jogurt a citronovou šťávu. Promíchej do krémové pomazánky.",
+        "S dohledem dospělého nastříhej pažitku kuchyňskými nůžkami. Vmíchej ji do pomazánky, ochutnej a podle potřeby lehce osol.",
+        "Dospělý nakrájí bagetu na plátky. Namaž je pomazánkou a rozděl na dvě porce. Zbytky ihned ulož zakryté do lednice a spotřebuj do druhého dne."
+      ]
     }
   ]
 }
