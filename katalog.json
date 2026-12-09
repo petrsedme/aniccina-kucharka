@@ -716,6 +716,38 @@
         "S dohledem dospělého nastříhej pažitku kuchyňskými nůžkami. Vmíchej ji do pomazánky, ochutnej a podle potřeby lehce osol.",
         "Dospělý nakrájí bagetu na plátky. Namaž je pomazánkou a rozděl na dvě porce. Zbytky ihned ulož zakryté do lednice a spotřebuj do druhého dne."
       ]
+    },
+    {
+      "id": "hrnickova-mramorova-babovka",
+      "title": "Hrníčková mramorová bábovka",
+      "method": "Peču",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "85 min včetně chladnutí",
+      "yield": "12 porcí",
+      "image": "https://www.eta.cz/tadyjedoma/images/cz/uploader/files/Recepty/Mramorova_II.jpg",
+      "ingredients": [
+        "2 hrnky polohrubé mouky (hrnek 250 ml)",
+        "¾ hrnku cukru krupice",
+        "2 vejce",
+        "1 hrnek mléka",
+        "½ hrnku řepkového oleje",
+        "1 sáček vanilkového cukru (8 g)",
+        "1 sáček kypřicího prášku (12 g)",
+        "2 lžíce neslazeného kakaa",
+        "1 lžíce mléka navíc",
+        "10 g másla a 2 lžíce hrubé mouky na formu",
+        "1 lžíce moučkového cukru na posypání"
+      ],
+      "steps": [
+        "Umyj si ruce. Dospělý předehřeje troubu na 170 °C při horním a dolním ohřevu. Formu na bábovku o objemu asi 2 litry vymaž máslem a vysyp hrubou moukou.",
+        "V míse metličkou rozmíchej vejce s oběma cukry. Přilij mléko a olej. Po práci se syrovými vejci si umyj ruce.",
+        "V jiné míse smíchej polohrubou mouku s kypřicím práškem. Přisyp k tekuté směsi a krátce promíchej dohladka. Syrové těsto neochutnávej.",
+        "Asi dvě třetiny těsta nalij do formy. Do zbytku vmíchej kakao a lžíci mléka. Tmavé těsto nalij na světlé a vidličkou lehce vytvoř několik vln.",
+        "Dospělý vloží formu do trouby. Peč 45–55 minut. Dospělý zkontroluje špejlí, zda na ní nezůstává syrové těsto, a formu vyndá v chňapkách.",
+        "Nech bábovku 15 minut chladnout ve formě. Dospělý ji opatrně vyklopí na talíř. Po zchladnutí ji popraš moučkovým cukrem a nakrájej s pomocí dospělého."
+      ]
     }
   ]
 }
