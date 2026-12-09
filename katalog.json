@@ -748,6 +748,32 @@
         "Dospělý vloží formu do trouby. Peč 45–55 minut. Dospělý zkontroluje špejlí, zda na ní nezůstává syrové těsto, a formu vyndá v chňapkách.",
         "Nech bábovku 15 minut chladnout ve formě. Dospělý ji opatrně vyklopí na talíř. Po zchladnutí ji popraš moučkovým cukrem a nakrájej s pomocí dospělého."
       ]
+    },
+    {
+      "id": "michana-vejce-na-topince",
+      "title": "Míchaná vajíčka s pažitkou na topince",
+      "method": "Smažím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "15 min",
+      "yield": "2 porce",
+      "image": "https://www.safefood.net/getmedia/eaab282d-3f8f-4fe7-baa2-84d3477b1ecf/scrambled-eggs.jpg?ext=.jpg&height=3264&width=4928",
+      "ingredients": [
+        "4 vejce",
+        "2 lžíce mléka",
+        "15 g másla",
+        "4 menší krajíce chleba",
+        "1 lžíce čerstvé pažitky",
+        "špetka soli"
+      ],
+      "steps": [
+        "Umyj si ruce a pažitku. S dohledem dospělého nastříhej pažitku kuchyňskými nůžkami.",
+        "Rozklepni vejce do misky, přidej mléko a sůl a prošlehej vidličkou. Umyj si ruce po práci se syrovými vejci.",
+        "Dospělý opeče chléb v topinkovači a rozehřeje máslo na pánvi na mírném stupni.",
+        "Za dohledu dospělého nalij vejce na pánev a pomalu je míchej stěrkou asi 3–5 minut, až úplně ztuhnou a nezůstane žádná tekutá část.",
+        "Dospělý odstaví horkou pánev. Rozděl vajíčka na opečené chleby a posyp pažitkou. Podávej ihned."
+      ]
     }
   ]
 }
