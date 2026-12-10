@@ -863,6 +863,37 @@
         "Dospělý vloží plech do trouby a po 8–10 minutách jej vyndá v chňapkách, jakmile okraje lehce zezlátnou. Stejně upeč zbytek a nech cukroví úplně vychladnout.",
         "Tvary s otvorem popraš cukrem. Plné tvary potřete tenkou vrstvou marmelády a přiklop pocukrovanými díly. Ulož do čisté uzavíratelné krabičky v chladu."
       ]
+    },
+    {
+      "id": "vanocni-bramborovy-salat",
+      "title": "Vánoční bramborový salát",
+      "method": "Vařím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "60 min + 2 hodiny chlazení",
+      "yield": "4 porce",
+      "image": "https://static.toprecepty.cz/fotky/images/8/7329-860-484.jpg",
+      "ingredients": [
+        "500 g salátových brambor (typ A)",
+        "100 g mrkve",
+        "80 g sterilovaného hrášku bez nálevu",
+        "80 g nakládaných okurek",
+        "2 vejce",
+        "100 g kupované majonézy",
+        "50 g bílého jogurtu",
+        "1 lžička plnotučné hořčice",
+        "1 lžíce nálevu z okurek",
+        "špetka soli"
+      ],
+      "steps": [
+        "Umyj si ruce, brambory a mrkev. Dospělý uvaří brambory ve slupce doměkka, asi 20–30 minut, a oloupanou mrkev zvlášť asi 15 minut.",
+        "Dospělý uvaří vejce natvrdo (asi 10 minut od začátku varu), slije horkou vodu a vše nechá zchladnout. Brambory a mrkev také nech vychladnout.",
+        "Oloupej vychladlé brambory a vejce. S dohledem dospělého nakrájej brambory, mrkev, vejce a okurky na malé kostičky.",
+        "V míse smíchej nakrájené suroviny a okapaný hrášek. V malé misce rozmíchej majonézu, jogurt, hořčici, nálev a sůl.",
+        "Zálivku jemně vmíchej do salátu, aby se brambory nerozmačkaly. Ochutnej a podle potřeby dosol.",
+        "Mísu zakryj a dej alespoň na dvě hodiny do lednice. Podávej vychlazené, zbytky ihned vrať do lednice a spotřebuj do dvou dnů."
+      ]
     }
   ]
 }
