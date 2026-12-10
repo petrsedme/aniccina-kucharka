@@ -834,6 +834,35 @@
         "S pomocí dospělého prolisuj česnek, přidej majoránku a povař ještě 3 minuty. Ochutnej malou vychladlou lžičku polévky a podle potřeby osol.",
         "Dospělý odstaví hrnec a nalije polévku do misek. Posyp petrželkou a před jídlem nech trochu zchladnout."
       ]
+    },
+    {
+      "id": "linecke-cukrovi-s-rybizovou-marmeladou",
+      "title": "Vánoční linecké cukroví s rybízovou marmeládou",
+      "method": "Peču",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "120 min včetně chlazení",
+      "yield": "asi 25 slepených kousků (5 porcí)",
+      "image": "https://www.oetker.cz/assets/recipes/assets/8452761961194e0bb4b181372e9588ab/1272x764/vnon-linecke-cukrov.webp",
+      "ingredients": [
+        "210 g hladké mouky",
+        "140 g studeného másla",
+        "70 g moučkového cukru",
+        "1 žloutek",
+        "½ lžičky nastrouhané kůry z omytého citronu s jedlou kůrou",
+        "80 g rybízové marmelády",
+        "1 lžíce moučkového cukru na posypání",
+        "1 lžíce hladké mouky na vál"
+      ],
+      "steps": [
+        "Umyj si ruce. Dospělý nakrájí máslo na malé kostičky a pomůže oddělit žloutek a nastrouhat citronovou kůru.",
+        "V míse promíchej mouku s cukrem a citronovou kůrou. Přidej máslo a prsty vytvoř drobenku. Přidej žloutek a rychle spoj v hladké těsto. Syrové těsto neochutnávej a umyj si ruce.",
+        "Těsto zplošti, zabal a nech 45 minut v lednici. Dospělý předehřeje troubu na 170 °C a připraví plechy s pečicím papírem.",
+        "Na lehce pomoučené ploše rozválej část těsta na tloušťku asi 3 mm. Vykrajuj kolečka nebo srdíčka o velikosti asi 4 cm. V polovině tvarů vykroj malý otvor. Zbytek těsta nech zatím v chladu.",
+        "Dospělý vloží plech do trouby a po 8–10 minutách jej vyndá v chňapkách, jakmile okraje lehce zezlátnou. Stejně upeč zbytek a nech cukroví úplně vychladnout.",
+        "Tvary s otvorem popraš cukrem. Plné tvary potřete tenkou vrstvou marmelády a přiklop pocukrovanými díly. Ulož do čisté uzavíratelné krabičky v chladu."
+      ]
     }
   ]
 }
