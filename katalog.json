@@ -800,6 +800,40 @@
         "Na dno skleniček rozděl většinu piškotů a pokapej je nálevem. Přidej polovinu krému, část mandarinek a zbytek krému.",
         "Ozdob zbývajícími mandarinkami a piškoty. Dej na 20 minut do lednice a podávej vychlazené. Zbytky uchovávej v lednici a sněz do druhého dne."
       ]
+    },
+    {
+      "id": "bramboracka-s-houbami",
+      "title": "Domácí bramboračka s houbami",
+      "method": "Vařím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "40 min",
+      "yield": "3 porce",
+      "image": "https://1gr.cz/fotky/idnes/22/081/r7/JVE86ec74_34452_102584659.jpg",
+      "ingredients": [
+        "350 g brambor",
+        "150 g čerstvých žampionů z obchodu",
+        "1 mrkev (asi 100 g)",
+        "50 g kořenové petržele",
+        "½ cibule",
+        "20 g másla",
+        "1 lžíce hladké mouky",
+        "750 ml zeleninového vývaru",
+        "1 stroužek česneku",
+        "½ lžičky drceného kmínu",
+        "1 lžička sušené majoránky",
+        "1 lžíce nasekané petrželky",
+        "sůl podle chuti"
+      ],
+      "steps": [
+        "Umyj si ruce a zeleninu. S pomocí dospělého oloupej brambory, mrkev, petržel a cibuli. Nakrájej je na malé kostičky a očištěné žampiony na plátky.",
+        "Dospělý rozehřeje máslo v hrnci. Pod jeho dohledem míchej cibuli a kořenovou zeleninu asi 4 minuty na mírném stupni.",
+        "Přidej žampiony a kmín a míchej dalších 5 minut. Přisyp mouku a krátce promíchej. Dospělý postupně přilije vývar.",
+        "Přidej brambory. S dospělým přiveď polévku k mírnému varu a vař asi 20–25 minut, dokud nejsou brambory měkké a houby důkladně uvařené.",
+        "S pomocí dospělého prolisuj česnek, přidej majoránku a povař ještě 3 minuty. Ochutnej malou vychladlou lžičku polévky a podle potřeby osol.",
+        "Dospělý odstaví hrnec a nalije polévku do misek. Posyp petrželkou a před jídlem nech trochu zchladnout."
+      ]
     }
   ]
 }
