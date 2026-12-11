@@ -922,6 +922,38 @@
         "Dospělý vloží plech do trouby. Peč asi 10–14 minut, dokud konce lehce nezezlátnou. Dospělý vyndá plech v chňapkách.",
         "Smíchej cukry na obalení. Rohlíčky nech několik minut zchladnout a ještě vlažné je opatrně obal. Úplně vychladlé ulož do čisté uzavíratelné krabičky."
       ]
+    },
+    {
+      "id": "cocka-na-kyselo-s-vejcem",
+      "title": "Čočka na kyselo s vajíčkem",
+      "method": "Vařím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "45 min + 1 hodina namáčení",
+      "yield": "2 porce",
+      "image": "https://static.toprecepty.cz/fotky/images/13/12911-860-484.jpg",
+      "ingredients": [
+        "160 g hnědé čočky",
+        "600 ml vody na vaření",
+        "1 malá cibule",
+        "15 g másla",
+        "1 lžíce hladké mouky",
+        "1–2 lžičky octa",
+        "1 bobkový list",
+        "2 vejce",
+        "špetka soli",
+        "2 krajíce chleba"
+      ],
+      "steps": [
+        "Umyj si ruce. Čočku přeber, propláchni a nech hodinu namočenou ve studené vodě.",
+        "Dospělý slije vodu, přidá čerstvou vodu a bobkový list. Čočku vařte mírným varem 20–35 minut doměkka podle návodu na obalu.",
+        "Dospělý mezitím uvaří vejce natvrdo asi 10 minut od začátku varu, zchladí je a pomůže ti s nakrájením cibule.",
+        "Dospělý slije čočku a odloží asi 150 ml vody z vaření. Vyjmi bobkový list.",
+        "Pod dohledem dospělého nech cibuli na másle změknout, přisyp mouku a míchej minutu. Dospělý postupně přilije odloženou vodu, společně míchejte a povařte 5 minut.",
+        "Vmíchej čočku, osol a přidej ocet podle chuti. Krátce prohřej pod dohledem dospělého.",
+        "Oloupej vychladlá vejce a s pomocí dospělého je rozpůl. Čočku rozděl na dva talíře a podávej s vejci a chlebem."
+      ]
     }
   ]
 }
