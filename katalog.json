@@ -894,6 +894,34 @@
         "Zálivku jemně vmíchej do salátu, aby se brambory nerozmačkaly. Ochutnej a podle potřeby dosol.",
         "Mísu zakryj a dej alespoň na dvě hodiny do lednice. Podávej vychlazené, zbytky ihned vrať do lednice a spotřebuj do dvou dnů."
       ]
+    },
+    {
+      "id": "vanilkove-rohlicky-s-orechy",
+      "title": "Vanilkové rohlíčky s vlašskými ořechy",
+      "method": "Peču",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "90 min včetně chlazení",
+      "yield": "30 rohlíčků (6 porcí)",
+      "image": "https://recepty.cuketka.cz/media/recipe/vanilkove_rohlicky/vanilkove_rohlicky_6_2048_50.jpg",
+      "ingredients": [
+        "150 g hladké mouky",
+        "100 g změklého másla",
+        "50 g jemně mletých vlašských ořechů",
+        "30 g moučkového cukru",
+        "1 sáček vanilkového cukru (8 g)",
+        "40 g moučkového cukru na obalení",
+        "1 sáček vanilkového cukru na obalení (8 g)"
+      ],
+      "steps": [
+        "Umyj si ruce. V míse smíchej mouku, ořechy, 30 g moučkového cukru a jeden sáček vanilkového cukru.",
+        "Přidej máslo a rukama spoj suroviny v hladké těsto. Syrové těsto neochutnávej. Zakryj ho a dej na 30 minut do lednice.",
+        "Dospělý předehřeje troubu na 170 °C a připraví plech s pečicím papírem.",
+        "Rozděl těsto na 30 podobně velkých kousků. Z každého vyválej krátký váleček, ohni ho do půlměsíce a polož na plech.",
+        "Dospělý vloží plech do trouby. Peč asi 10–14 minut, dokud konce lehce nezezlátnou. Dospělý vyndá plech v chňapkách.",
+        "Smíchej cukry na obalení. Rohlíčky nech několik minut zchladnout a ještě vlažné je opatrně obal. Úplně vychladlé ulož do čisté uzavíratelné krabičky."
+      ]
     }
   ]
 }
