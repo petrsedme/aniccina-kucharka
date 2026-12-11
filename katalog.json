@@ -954,6 +954,36 @@
         "Vmíchej čočku, osol a přidej ocet podle chuti. Krátce prohřej pod dohledem dospělého.",
         "Oloupej vychladlá vejce a s pomocí dospělého je rozpůl. Čočku rozděl na dva talíře a podávej s vejci a chlebem."
       ]
+    },
+    {
+      "id": "jablka-v-zupanu",
+      "title": "Jablka v županu se skořicí",
+      "method": "Smažím",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "30 min",
+      "yield": "2 porce",
+      "image": "https://tvojezdravie.sk/storage/app/uploads/public/663/658/9db/Depositphotos_4098761_XL-1690369294_984_0_.webp",
+      "ingredients": [
+        "2 střední jablka",
+        "1 vejce",
+        "90 g hladké mouky",
+        "80 ml mléka",
+        "½ lžičky kypřicího prášku",
+        "špetka soli",
+        "2 lžíce řepkového oleje na smažení",
+        "1 lžíce moučkového cukru",
+        "½ lžičky mleté skořice"
+      ],
+      "steps": [
+        "Umyj si ruce a jablka. Dospělý jablka oloupe, odstraní jádřince a nakrájí je na kolečka silná asi 8 mm. Osuš je papírovou utěrkou.",
+        "V misce rozmíchej vejce s mlékem. Přidej mouku, kypřicí prášek a sůl a metličkou vytvoř husté hladké těstíčko. Syrové těsto neochutnávej a umyj si ruce.",
+        "Kolečka jablek postupně namáčej do těstíčka a nech přebytek okapat.",
+        "Dospělý rozehřeje trochu oleje na pánvi na středním stupni a opatrně vloží obalená jablka. Smažení a obracení nech na dospělém, asi 2–3 minuty z každé strany, až je těstíčko zlaté a úplně propečené.",
+        "Dospělý přendá jablka na papírovou utěrku a stejným způsobem osmaží zbytek. Nech je několik minut zchladnout.",
+        "Smíchej moučkový cukr se skořicí, jablka lehce posyp a rozděl na dva talíře."
+      ]
     }
   ]
 }
