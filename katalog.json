@@ -1012,6 +1012,35 @@
         "Dospělý vloží plech do trouby. Peč 15–18 minut, až náplň úplně ztuhne a povrch zezlátne. Pokud je vejce ještě tekuté, peč déle. Dospělý vyndá plech v chňapkách.",
         "Nech rohlíky několik minut zchladnout. Posyp pažitkou a podávej s ředkvičkami, které nakrájí dospělý."
       ]
+    },
+    {
+      "id": "tvarohove-knedliky-s-jahodami",
+      "title": "Tvarohové knedlíky s jahodami",
+      "method": "Vařím",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "40 min",
+      "yield": "2 porce (10 knedlíků)",
+      "image": "https://static.toprecepty.cz/fotky/images/3/2553-860-484.jpg",
+      "ingredients": [
+        "250 g měkkého tvarohu v kostce",
+        "130 g polohrubé mouky + 1 lžíce na podsypání",
+        "1 žloutek",
+        "špetka soli",
+        "10 menších jahod (asi 150 g)",
+        "30 g másla",
+        "50 g tvrdého tvarohu na posypání",
+        "2 lžíce moučkového cukru"
+      ],
+      "steps": [
+        "Umyj si ruce a jahody. Odstraň stopky a jahody osuš.",
+        "V míse spoj měkký tvaroh, žloutek, mouku a špetku soli. Vypracuj měkké těsto. Pokud je příliš lepivé, přidej trochu mouky. Syrové těsto neochutnávej a umyj si ruce.",
+        "Na pomoučené ploše rozděl těsto na deset kousků. Každý zplošti, doprostřed vlož jahodu a pečlivě ji uzavři do těsta. Vytvaruj hladké kuličky.",
+        "Dospělý přivede vodu ve velkém hrnci k varu a opatrně vloží knedlíky. Vařte mírným varem 8–10 minut podle velikosti. Dospělý jeden knedlík rozkrojí a zkontroluje, že těsto není syrové.",
+        "Dospělý vyndá knedlíky děrovanou naběračkou, rozpustí máslo a nastrouhá tvrdý tvaroh.",
+        "Rozděl knedlíky na dva talíře, posyp tvarohem a cukrem a nech dospělého přelít máslem. Před jídlem nech trochu zchladnout."
+      ]
     }
   ]
 }
