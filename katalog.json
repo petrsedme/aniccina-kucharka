@@ -984,6 +984,34 @@
         "Dospělý přendá jablka na papírovou utěrku a stejným způsobem osmaží zbytek. Nech je několik minut zchladnout.",
         "Smíchej moučkový cukr se skořicí, jablka lehce posyp a rozděl na dva talíře."
       ]
+    },
+    {
+      "id": "zapecene-rohliky-se-sunkou-a-syrem",
+      "title": "Zapečené rohlíky se šunkou a sýrem",
+      "method": "Peču",
+      "tags": [
+        "Slané"
+      ],
+      "time": "30 min",
+      "yield": "2 porce (4 půlky)",
+      "image": "https://d50-a.sdn.cz/d_50/c_img_QM_n/TP5CK/zapecene-rohliky.jpeg?fl=cro%2C0%2C0%2C2666%2C2000%7Cres%2C1200%2C%2C1%7Cjpg%2C80%2C%2C1",
+      "ingredients": [
+        "2 rohlíky",
+        "2 vejce",
+        "60 g strouhaného eidamu",
+        "50 g šunky",
+        "1 lžíce nasekané pažitky",
+        "špetka soli",
+        "4 ředkvičky k podávání"
+      ],
+      "steps": [
+        "Umyj si ruce, pažitku a ředkvičky. Dospělý předehřeje troubu na 190 °C a vyloží plech pečicím papírem.",
+        "Dospělý podélně rozkrojí rohlíky a nakrájí šunku na malé kostičky. Z každé půlky lžičkou vyber trochu střídky, aby vznikla mělká mistička.",
+        "V misce rozšlehej vejce, přidej šunku, sýr a špetku soli. Po práci se syrovými vejci si umyj ruce.",
+        "Půlky rohlíků polož na plech a lžící do nich rozděl náplň tak, aby nepřetékala.",
+        "Dospělý vloží plech do trouby. Peč 15–18 minut, až náplň úplně ztuhne a povrch zezlátne. Pokud je vejce ještě tekuté, peč déle. Dospělý vyndá plech v chňapkách.",
+        "Nech rohlíky několik minut zchladnout. Posyp pažitkou a podávej s ředkvičkami, které nakrájí dospělý."
+      ]
     }
   ]
 }
