@@ -1041,6 +1041,34 @@
         "Dospělý vyndá knedlíky děrovanou naběračkou, rozpustí máslo a nastrouhá tvrdý tvaroh.",
         "Rozděl knedlíky na dva talíře, posyp tvarohem a cukrem a nech dospělého přelít máslem. Před jídlem nech trochu zchladnout."
       ]
+    },
+    {
+      "id": "mrkvova-pomazanka-s-tvarohem",
+      "title": "Mrkvová pomazánka s tvarohem",
+      "method": "Bez vaření",
+      "tags": [
+        "Slané"
+      ],
+      "time": "15 min",
+      "yield": "2 porce (8 jednohubek)",
+      "image": "https://www.toprecepty.cz/fotky/recepty/0692/mrkvova-pomazanka-s-tvarohem-249417-677-508-nw.jpg",
+      "ingredients": [
+        "150 g měkkého tvarohu",
+        "100 g mrkve",
+        "20 g změklého másla",
+        "1 lžíce bílého jogurtu",
+        "1 lžička citronové šťávy",
+        "špetka soli",
+        "1 menší bageta (asi 120 g)",
+        "2 snítky petrželky"
+      ],
+      "steps": [
+        "Umyj si ruce, mrkev a petrželku. Dospělý mrkev oloupe a nastrouhá najemno.",
+        "V misce vidličkou rozmíchej tvaroh, změklé máslo a jogurt do hladkého krému.",
+        "Odlož trochu nastrouhané mrkve na ozdobu. Zbytek vmíchej do krému společně s citronovou šťávou a špetkou soli.",
+        "Dospělý nakrájí bagetu na osm plátků. Každý namaž pomazánkou a ozdob mrkví a lístkem petrželky.",
+        "Rozděl jednohubky na dva talíře. Zbylou pomazánku ulož zakrytou do lednice a spotřebuj do druhého dne."
+      ]
     }
   ]
 }
