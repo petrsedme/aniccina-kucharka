@@ -1133,6 +1133,37 @@
         "Dospělý ochutná a podle potřeby přidá sůl a pepř. Nalije polévku do dvou misek.",
         "Přidej sýr a křupavé krutony těsně před podáváním. Nech polévku trochu vychladnout."
       ]
+    },
+    {
+      "id": "vanocni-vosi-hnizda",
+      "title": "Vánoční vosí hnízda s vanilkovým krémem",
+      "method": "Bez vaření",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "45 min + 1 hodina chlazení",
+      "yield": "20 kusů (5 porcí)",
+      "image": "https://cdn.administrace.tv/2024/12/18/medium_169/8a3597e295ea02485a5fbd791746ceff.jpg",
+      "ingredients": [
+        "150 g dětských piškotů na těsto",
+        "20 kulatých piškotů na podložení",
+        "60 g moučkového cukru na těsto",
+        "70 g změklého másla na těsto",
+        "15 g kakaa",
+        "2–3 lžíce mléka",
+        "60 g změklého másla na krém",
+        "35 g moučkového cukru na krém",
+        "1 lžička vanilkového cukru",
+        "1 lžíce moučkového cukru na formičku"
+      ],
+      "steps": [
+        "Umyj si ruce. Piškoty na těsto rozdrť válečkem v uzavřeném sáčku.",
+        "Smíchej drobečky, cukr, kakao a máslo. Přidávej mléko po lžících a vypracuj tvárnou hmotu. Nech ji 20 minut v lednici.",
+        "Máslo na krém utři s moučkovým a vanilkovým cukrem dohladka. Pokud použiješ elektrický šlehač, požádej dospělého o pomoc.",
+        "Formičku na vosí hnízda lehce vysyp cukrem. Vtlač dovnitř kousek těsta a koncem vařečky vytvoř důlek.",
+        "Důlek naplň krémem, přiklop kulatým piškotem a opatrně otevři formičku. Opakuj se zbytkem těsta.",
+        "Hotová hnízda nech alespoň 40 minut ztuhnout v lednici. Uchovávej je v uzavřené krabičce v lednici a sněz do tří dnů."
+      ]
     }
   ]
 }
