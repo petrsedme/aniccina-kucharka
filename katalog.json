@@ -1102,6 +1102,37 @@
         "Prosej cukr na polevu a po kapkách přidávej citronovou šťávu, až vznikne hustá hladká poleva. Dospělý pomůže připravit zdobicí sáček.",
         "Ozdob perníčky tečkami a čárami. Nech polevu několik hodin zaschnout a cukroví ulož do čisté uzavíratelné krabičky."
       ]
+    },
+    {
+      "id": "domaci-cesnecka-s-krutony",
+      "title": "Domácí česnečka s křupavými krutony",
+      "method": "Vařím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "30 min",
+      "yield": "2 porce",
+      "image": "https://cdn.penny.de/dam/jcr%3A61e0965d-abc8-4691-9164-78f3c378b3b2/Tschechische%20Knoblauchsuppe%20I%20Foto%20Jennifer%20Braun-3510-45_PENNY_1.jpg?impolicy=storygallery&imwidth=1600",
+      "ingredients": [
+        "250 g brambor",
+        "600 ml zeleninového vývaru",
+        "3 stroužky česneku",
+        "30 g slaniny",
+        "1/2 lžičky drceného kmínu",
+        "1 lžička sušené majoránky",
+        "2 krajíce chleba",
+        "1 lžička oleje",
+        "40 g strouhaného eidamu",
+        "špetka soli a pepře"
+      ],
+      "steps": [
+        "Umyj si ruce a brambory. Dospělý oloupe brambory a česnek a nakrájí brambory, slaninu a chléb na malé kostky.",
+        "Dospělý krátce opeče slaninu v hrnci, přilije vývar a přidá brambory s kmínem. Společně vařte mírným varem asi 15 minut, dokud brambory nezměknou.",
+        "Oloupaný česnek prolisuj do misky. Majoránku promni mezi prsty a obojí přidej do polévky pod dohledem dospělého. Povařte ještě 2 minuty.",
+        "Dospělý na pánvi rozehřeje olej a opeče kostky chleba dozlatova. Horké pánve se nedotýkej.",
+        "Dospělý ochutná a podle potřeby přidá sůl a pepř. Nalije polévku do dvou misek.",
+        "Přidej sýr a křupavé krutony těsně před podáváním. Nech polévku trochu vychladnout."
+      ]
     }
   ]
 }
