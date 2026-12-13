@@ -1069,6 +1069,39 @@
         "Dospělý nakrájí bagetu na osm plátků. Každý namaž pomazánkou a ozdob mrkví a lístkem petrželky.",
         "Rozděl jednohubky na dva talíře. Zbylou pomazánku ulož zakrytou do lednice a spotřebuj do druhého dne."
       ]
+    },
+    {
+      "id": "vanocni-medove-pernicky",
+      "title": "Vánoční medové perníčky s citronovou polevou",
+      "method": "Peču",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "75 min + odležení přes noc a zaschnutí polevy",
+      "yield": "40 perníčků (8 porcí)",
+      "image": "https://static.toprecepty.cz/fotky/images/17/16114-860-484.jpg",
+      "ingredients": [
+        "400 g hladké mouky",
+        "140 g moučkového cukru",
+        "80 g změklého másla",
+        "2 vejce",
+        "60 g tekutého medu",
+        "1 zarovnaná lžička jedlé sody",
+        "2 lžičky perníkového koření",
+        "1 lžička kakaa",
+        "1 lžíce mouky na podsypání",
+        "100 g moučkového cukru na polevu",
+        "2–3 lžičky citronové šťávy"
+      ],
+      "steps": [
+        "Umyj si ruce. V míse promíchej mouku, cukr, sodu, koření a kakao.",
+        "Přidej máslo, med a vejce. Rukama vypracuj hladké těsto, zabal ho a nech přes noc v lednici. Syrové těsto neochutnávej a umyj si ruce.",
+        "Druhý den dospělý předehřeje troubu na 170 °C a vyloží plechy pečicím papírem.",
+        "Na lehce pomoučené ploše rozválej těsto na tloušťku 4 mm. Vykrajuj hvězdičky, srdíčka nebo stromečky a pokládej je na plech s rozestupy.",
+        "Dospělý vloží plech do trouby a po 8–10 minutách jej vyndá v chňapkách, jakmile okraje lehce zezlátnou. Perníčky nech úplně vychladnout.",
+        "Prosej cukr na polevu a po kapkách přidávej citronovou šťávu, až vznikne hustá hladká poleva. Dospělý pomůže připravit zdobicí sáček.",
+        "Ozdob perníčky tečkami a čárami. Nech polevu několik hodin zaschnout a cukroví ulož do čisté uzavíratelné krabičky."
+      ]
     }
   ]
 }
