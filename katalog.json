@@ -1164,6 +1164,37 @@
         "Důlek naplň krémem, přiklop kulatým piškotem a opatrně otevři formičku. Opakuj se zbytkem těsta.",
         "Hotová hnízda nech alespoň 40 minut ztuhnout v lednici. Uchovávej je v uzavřené krabičce v lednici a sněz do tří dnů."
       ]
+    },
+    {
+      "id": "smazeny-kvetak-s-bramborami",
+      "title": "Smažený květák s bramborami",
+      "method": "Smažím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "45 min",
+      "yield": "2 porce",
+      "image": "https://1gr.cz/fotky/idnes/24/012/r7/BAP_38248_103472248.jpg",
+      "ingredients": [
+        "400 g květáku",
+        "400 g brambor",
+        "40 g hladké mouky",
+        "2 vejce",
+        "80 g strouhanky",
+        "150 ml řepkového oleje na smažení",
+        "10 g másla",
+        "1 lžíce nasekané pažitky",
+        "4 lžíce tatarské omáčky",
+        "sůl"
+      ],
+      "steps": [
+        "Umyj si ruce a zeleninu. Dospělý oloupe a nakrájí brambory a rozdělí květák na malé růžičky.",
+        "Dospělý dá brambory vařit do osolené vody asi na 20 minut. V druhém hrnci předvaří květák 5 minut, scedí jej a nechá vychladnout a oschnout.",
+        "Připrav tři misky: s moukou, rozšlehanými vejci a strouhankou. Růžičky postupně obal v každé misce. Po práci se syrovými vejci si umyj ruce.",
+        "Dospělý rozehřeje olej na pánvi a květák po dávkách smaží ze všech stran dozlatova. K horkému oleji se nepřibližuj. Hotové růžičky dospělý odloží na papírovou utěrku.",
+        "Dospělý slije brambory. Přidej máslo a pažitku a opatrně promíchej.",
+        "Rozděl květák a brambory na dva talíře, přidej tatarskou omáčku a nech jídlo trochu vychladnout."
+      ]
     }
   ]
 }
