@@ -1195,6 +1195,38 @@
         "Dospělý slije brambory. Přidej máslo a pažitku a opatrně promíchej.",
         "Rozděl květák a brambory na dva talíře, přidej tatarskou omáčku a nech jídlo trochu vychladnout."
       ]
+    },
+    {
+      "id": "zemlovka-z-vanocky",
+      "title": "Žemlovka z vánočky s jablky a tvarohem",
+      "method": "Peču",
+      "tags": [
+        "Sladké"
+      ],
+      "time": "65 min",
+      "yield": "4 porce",
+      "image": "https://kuchynelidlu.cz/productFiles/7806/1-KW-48-22-beautyshot-Zemlovka-z-vanocky-jablek-a-tvarohu-1132x637.jpeg",
+      "ingredients": [
+        "300 g vánočky",
+        "300 ml mléka",
+        "2 vejce",
+        "400 g jablek",
+        "250 g měkkého tvarohu",
+        "30 g cukru",
+        "1 sáček vanilkového cukru (8 g)",
+        "1 lžička skořice",
+        "30 g rozinek",
+        "20 g másla",
+        "1 lžička moučkového cukru"
+      ],
+      "steps": [
+        "Umyj si ruce a jablka. Dospělý nakrájí vánočku na plátky a jablka zbaví jadřinců a nakrájí na tenké plátky.",
+        "Dospělý předehřeje troubu na 180 °C. Malou zapékací misku (asi 20 × 20 cm) vymaž polovinou másla.",
+        "V misce rozšlehej vejce s 250 ml mléka a vanilkovým cukrem. Tvaroh rozmíchej se zbývajícím mlékem a polovinou cukru. Jablka promíchej se skořicí, rozinkami a zbytkem cukru.",
+        "Polovinu plátků vánočky krátce namoč do vaječného mléka a rozlož na dno. Přidej tvaroh a jablka. Zakryj zbývající namočenou vánočkou, přelij zbytkem vaječného mléka a poklaď kousky másla. Syrovou směs neochutnávej a umyj si ruce.",
+        "Dospělý vloží misku do trouby a peče 35–40 minut, až povrch zezlátne a vaječná směs uvnitř zcela ztuhne. Horkou misku vyndá v chňapkách.",
+        "Nech žemlovku 10 minut odpočinout. Posyp moučkovým cukrem a rozděl na čtyři porce."
+      ]
     }
   ]
 }
