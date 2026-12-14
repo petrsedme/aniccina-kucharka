@@ -1227,6 +1227,40 @@
         "Dospělý vloží misku do trouby a peče 35–40 minut, až povrch zezlátne a vaječná směs uvnitř zcela ztuhne. Horkou misku vyndá v chňapkách.",
         "Nech žemlovku 10 minut odpočinout. Posyp moučkovým cukrem a rozděl na čtyři porce."
       ]
+    },
+    {
+      "id": "jihoceska-kulajda",
+      "title": "Jihočeská kulajda s vejcem a koprem",
+      "method": "Vařím",
+      "tags": [
+        "Slané"
+      ],
+      "time": "40 min",
+      "yield": "2 porce",
+      "image": "https://thegaze.media/storage/app/media/uploaded-files/Photo-%20Kulajda.jpg",
+      "ingredients": [
+        "300 g brambor",
+        "150 g čerstvých žampionů",
+        "500 ml zeleninového vývaru",
+        "150 ml smetany ke šlehání",
+        "15 g másla",
+        "1 vrchovatá lžíce hladké mouky",
+        "2 vejce",
+        "2 lžíce nasekaného kopru",
+        "1 bobkový list",
+        "½ lžičky kmínu",
+        "1–2 lžičky octa",
+        "½ lžičky cukru",
+        "sůl podle chuti"
+      ],
+      "steps": [
+        "Umyj si ruce, brambory, žampiony a kopr. Dospělý oloupe brambory a nakrájí je na kostky, žampiony na plátky.",
+        "Dospělý v hrnci rozpustí máslo a opéká žampiony asi 5 minut. Přidá brambory, vývar, kmín a bobkový list. Vaří mírným varem asi 15–20 minut, dokud brambory nezměknou.",
+        "Mezitím dospělý uvaří vejce natvrdo (asi 10 minut od začátku varu), zchladí je ve studené vodě a nechá tě je oloupat.",
+        "Ve studené smetaně metličkou rozmíchej mouku dohladka. Dospělý vyjme bobkový list, za míchání přilije smetanu a polévku mírně povaří dalších 8 minut.",
+        "Dospělý vypne sporák. Přidejte kopr, cukr, ocet po malých dávkách a podle potřeby sůl. Před ochutnáním nech lžičku polévky vychladnout.",
+        "Dospělý rozdělí polévku do dvou misek a rozpůlí vejce. Do každé misky dej jedno vejce a ozdob koprem. Před jídlem nech polévku trochu vychladnout."
+      ]
     }
   ]
 }
